@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal academic homepage" />
+    <title>Dr. Alex Morgan | Scientist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark">AM</span>
+        <span class="brand-name">Alex Morgan</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav id="primary-navigation" class="tabs" aria-label="Primary navigation">
+        <button class="tab active" type="button" data-page="home">Home</button>
+        <button class="tab" type="button" data-page="research">Research</button>
+        <button class="tab" type="button" data-page="publications">Publications</button>
+        <button class="tab" type="button" data-page="teaching">Teaching</button>
+        <button class="tab" type="button" data-page="contact">Contact</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page active" id="home" data-page-panel>
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Earth &amp; Environmental Science</p>
+            <h1>Studying our planet,<br />one discovery at a time.</h1>
+            <p class="intro">I am an environmental scientist exploring how ecosystems respond to a changing climate. My work brings together field observations, remote sensing, and data science.</p>
+            <button class="text-link" type="button" data-go="research">Explore my research <span aria-hidden="true">→</span></button>
+          </div>
+          <figure class="portrait">
+            <div class="portrait-art" role="img" aria-label="Placeholder portrait">
+              <span>AM</span>
+            </div>
+            <figcaption>
+              <strong>Dr. Alex Morgan</strong>
+              <span>Associate Professor</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="highlights">
+          <article><span class="highlight-number">01</span><h2>Climate Research</h2><p>Understanding ecological change across landscapes and timescales.</p></article>
+          <article><span class="highlight-number">02</span><h2>Open Science</h2><p>Creating transparent datasets and tools for the wider research community.</p></article>
+          <article><span class="highlight-number">03</span><h2>Field Programs</h2><p>Connecting local observations with global environmental patterns.</p></article>
+        </div>
+      </section>
+
+      <section class="page" id="research" data-page-panel>
+        <header class="page-heading"><p class="eyebrow">Current Work</p><h1>Research</h1><p>Placeholder description of research interests and ongoing projects.</p></header>
+        <div class="content-grid">
+          <article class="feature-card"><span>01</span><h2>Climate &amp; Ecosystems</h2><p>Investigating how warming temperatures alter ecosystem structure and function.</p></article>
+          <article class="feature-card"><span>02</span><h2>Remote Sensing</h2><p>Using satellite observations to measure environmental change at regional scales.</p></article>
+          <article class="feature-card"><span>03</span><h2>Data-Driven Ecology</h2><p>Developing statistical methods to understand complex ecological data.</p></article>
+        </div>
+      </section>
+
+      <section class="page" id="publications" data-page-panel>
+        <header class="page-heading"><p class="eyebrow">Selected Work</p><h1>Publications</h1><p>A selection of recent articles, reports, and contributions.</p></header>
+        <div class="publication-list">
+          <article><time>2026</time><div><h2>Placeholder title: Climate patterns and ecosystem response</h2><p>Morgan, A., Smith, J., &amp; Chen, L.</p></div><span>Journal Name</span></article>
+          <article><time>2025</time><div><h2>Placeholder title: Remote observations across landscapes</h2><p>Morgan, A. &amp; Williams, R.</p></div><span>Journal Name</span></article>
+          <article><time>2024</time><div><h2>Placeholder title: Methods for long-term environmental monitoring</h2><p>Chen, L., Morgan, A., &amp; Patel, S.</p></div><span>Journal Name</span></article>
+        </div>
+      </section>
+
+      <section class="page" id="teaching" data-page-panel>
+        <header class="page-heading"><p class="eyebrow">Courses &amp; Mentorship</p><h1>Teaching</h1><p>Placeholder summary of teaching philosophy and academic programs.</p></header>
+        <div class="teaching-list">
+          <article><span class="course-code">ENV 301</span><div><h2>Environmental Systems</h2><p>Upper-level course · Fall</p></div></article>
+          <article><span class="course-code">ENV 415</span><div><h2>Climate Data Science</h2><p>Graduate seminar · Spring</p></div></article>
+          <article><span class="course-code">SCI 101</span><div><h2>Introduction to Earth Science</h2><p>Undergraduate course · Spring</p></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="contact" data-page-panel>
+        <header class="page-heading"><p class="eyebrow">Get in Touch</p><h1>Contact</h1></header>
+        <div class="contact-layout">
+          <div>
+            <p class="contact-lead">Interested in collaboration, graduate study, or a conversation about environmental science?</p>
+            <a class="email" href="mailto:alex.morgan@example.com">alex.morgan@example.com</a>
+          </div>
+          <address>
+            <strong>Department of Earth Sciences</strong>
+            Science Hall, Room 204<br />
+            123 University Avenue<br />
+            City, State 00000
+          </address>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
